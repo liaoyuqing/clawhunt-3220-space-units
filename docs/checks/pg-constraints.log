@@ -1,0 +1,8 @@
+DRIVER | CHECK_unit_type | CheckViolation
+CHECK_unit_type_rejects_warehouse | expected=rejected | actual=rejected | PASS
+first_unit_no_accepted | expected=accepted | actual=accepted | PASS
+DRIVER | duplicate_live_unit_no | UniqueViolation
+duplicate_live_unit_no_rejected | expected=rejected | actual=rejected | PASS
+unit_no_reusable_after_soft_delete | expected=accepted | actual=accepted | PASS
+RESULT: 4 checks, 4 passed
+EXIT=0
